@@ -1,0 +1,30 @@
+number = int(input("Введи натуральное число: "))
+
+posledniy_znak = number % 10
+
+schet_3 = 0
+schet_last = 0
+schet_chet = 0
+summ_cifr_bolshe_5 = 0
+proizvedenie_cifr_bolshe_7 = 0
+schet_0_and_5 = 0
+
+while n > 0:
+    last_znak = n % 10
+    n = n // 10
+
+    if last_znak == 3:
+        schet_3 += 1
+
+    if last_znak == posledniy_znak:
+        schet_last += 1
+
+    if last_znak % 2 == 0:
+        schet_chet += 1
+
+    if last_znak > 5:
+        summ_cifr_bolshe_5 += last_znak
+
+    if last_znak > 7:
+        proizvedenie_cifr_bolshe_7 *= last_znak
+
